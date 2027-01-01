@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Markdown Lint
-        uses: ruzickap/action-my-markdown-linter@ff39c4f82dba327033792dcc4c60f45ac5a10066
+        uses: ruzickap/action-my-markdown-linter@797ff8311030bca7b2d9511a8ff013f3024d1a0b
         with:
           debug: true
           config_file: .github/.markdownlint.yml
